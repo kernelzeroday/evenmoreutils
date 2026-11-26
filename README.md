@@ -56,6 +56,7 @@ Fan out to the open web instead of one walled garden.
 | [4chan-cli](tools/4chan-cli) | `4chan` | Read-only 4chan — boards, catalogs, threads, and archives via the official JSON API, with agent-friendly JSON output |
 | [groundnews-rs](tools/groundnews-rs) | `groundnews` | Ground News CLI — news bias, blindspots, and source coverage from the terminal |
 | [metacritic](tools/metacritic) | `metacritic` | Query Metacritic from the terminal — no API keys, no scraping |
+| [anime-cli](tools/anime-cli) | `anime` | Search anime and browse MyAnimeList rankings via Tenrai, with score and JSON output |
 | [polymarket-cli](tools/polymarket-cli) | `polymarket` | Query prediction markets — search, view a market, chart its price history |
 | [internet-research](tools/internet-research) | `dialup` | Curated catalog + connector for public-access Unix systems, tilde clubs, BBSes, and MUDs discovered via Shodan |
 
@@ -96,6 +97,24 @@ of scraping a web UI.
 | [anonkeyst](tools/anonkeyst) | `anonkeyst` | CLI for anonkey.st, an anonymous OpenAI-compatible proxy |
 | [cla](tools/cla) | `cla` | Claude Code profile launcher — multi-provider (Anthropic, DeepSeek, OpenRouter) usage tracking, token caching, config aliases, shell completions |
 
+### Full-screen terminal apps
+
+Focused keyboard-driven apps with split panes, searchable lists, previews, and
+status/help bars. These use the same visual direction across the collection while
+remaining independent tools.
+
+| Tool | Binary | What it does |
+|---|---|---|
+| [sparkle](tools/sparkle) | `sparkle` | Terminal-first LLM chat and prompt workspace |
+| [seance](tools/seance) | `seance` | Find, preview, and resume coding-agent sessions |
+| [sd-tui](tools/sd-tui) | `sd-tui` | Full-screen interface for stable-diffusion.cpp |
+
+### System & device tools
+
+| Tool | Binary | What it does |
+|---|---|---|
+| [grim_reaper](tools/grim_reaper) | `grim-reaper` | SSH heartbeat dead-man switch |
+
 ### Federated / self-hosted infra
 
 | Tool | Binary | What it does |
@@ -115,10 +134,16 @@ of scraping a web UI.
 
 ## Why submodules
 
-Each tool ships, versions, and releases independently — they're real crates with
+Most tools ship, version, and release independently — they're real crates with
 their own history, issues, and `cargo install --path .` workflow. Submodules keep
 that independence while still giving this repo one place to discover the whole set
 and pin a known-good combination of versions.
+
+The terminal apps below are TUI-first and follow the same keyboard-driven design
+language. For discovery tools, the plan is to keep useful CLI/JSON modes and add
+full-screen browsing where it improves reading. The anime ratings shown by `anime`
+come from MyAnimeList through the community Tenrai API; they are not Metacritic
+scores.
 
 ## License
 

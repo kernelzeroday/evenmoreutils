@@ -100,3 +100,18 @@
 [submodule "tools/4chan-cli"]
 	path = tools/4chan-cli
 	url = https://github.com/kernelzeroday/4chan-cli.git
+[submodule "tools/sparkle"]
+	path = tools/sparkle
+	url = https://github.com/kernelzeroday/sparkle.git
+[submodule "tools/seance"]
+	path = tools/seance
+	url = https://github.com/kernelzeroday/seance.git
+[submodule "tools/sd-tui"]
+	path = tools/sd-tui
+	url = https://github.com/kernelzeroday/sd-tui.git
+[submodule "tools/grim_reaper"]
+	path = tools/grim_reaper
+	url = https://github.com/kernelzeroday/grim_reaper.git
+[submodule "tools.anime-cli"]
+	path = tools/anime-cli
+	url = https://github.com/kernelzeroday/anime-cli.git
