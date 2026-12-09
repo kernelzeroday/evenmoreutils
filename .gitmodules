@@ -115,3 +115,9 @@
 [submodule "tools.anime-cli"]
 	path = tools/anime-cli
 	url = https://github.com/kernelzeroday/anime-cli.git
+[submodule "tools/weather-cli"]
+	path = tools/weather-cli
+	url = https://github.com/kernelzeroday/weather-cli.git
+[submodule "tools/stocks-cli"]
+	path = tools/stocks-cli
+	url = https://github.com/kernelzeroday/stocks-cli.git
