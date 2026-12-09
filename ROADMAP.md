@@ -5,6 +5,7 @@
 - [x] Add the ready Rust tools `sparkle`, `seance`, `sd-tui`, and `grim_reaper`.
 - [x] Add the initial `anime` rankings/search client.
 - [x] Give `nyaa` standard help/version output, result limits, and a minimum-seeder filter.
+- [x] Add the `weather-cli` and `stocks-cli` Rust CLI equivalents of the wxgtk and gtk-stocks GTK apps (sharing the apps' configs) as submodules.
 - [x] Remove wiki's pager mode and honor its documented page width option.
 - [ ] Create and publish the `kernelzeroday/anime-cli` upstream repository, then verify a fresh recursive clone can fetch it.
 

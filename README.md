@@ -84,6 +84,16 @@ of scraping a web UI.
 | [jellyfin-cli](tools/jellyfin-cli) | `jf` | Jellyfin media server CLI — Quick Connect login, browse, control playback |
 | [roku-cli](tools/roku-cli) | `roku` | Control a Roku device directly over ECP on your LAN — keypresses, text input, app launch |
 
+### Live data
+
+Read live market and weather data from public APIs, honoring the same configs the
+GTK apps use.
+
+| Tool | Binary | What it does |
+|---|---|---|
+| [weather-cli](tools/weather-cli) | `weather` | Weather CLI equivalent of the wxgtk GTK4 app — reads your saved `~/.config/wxgtk/config.json` locations and units; prints conditions, air quality, sunrise/sunset, daily and hourly forecasts |
+| [stocks-cli](tools/stocks-cli) | `stocks` | Stock tracker CLI equivalent of the gtk-stocks GTK4 app — reads your saved `~/.config/gtk-stocks/watchlist.json`; prints quotes, 52-week ranges, recent news, and search |
+
 ### Reading
 
 | Tool | Binary | What it does |
