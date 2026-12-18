@@ -100,6 +100,12 @@ GTK apps use.
 |---|---|---|
 | [epub](tools/epub) | `epub` | Non-interactive EPUB text extraction — list chapters, extract by index/range, pipe to stdout |
 
+### Archives & research
+
+| Tool | Binary | What it does |
+|---|---|---|
+| [jmail](tools/jmail) | `jmail` | Search and browse jmail.world — emails, threads, attachments, documents, photos, flight logs, Amazon orders, iMessages, and topic taxonomy |
+
 ### AI / LLM tooling
 
 | Tool | Binary | What it does |
