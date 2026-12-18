@@ -121,3 +121,6 @@
 [submodule "tools/stocks-cli"]
 	path = tools/stocks-cli
 	url = https://github.com/kernelzeroday/stocks-cli.git
+[submodule "tools/jmail"]
+	path = tools/jmail
+	url = https://github.com/kernelzeroday/jmail.git
